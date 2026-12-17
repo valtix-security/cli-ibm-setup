@@ -1,0 +1,4 @@
+delete-ibm-cisco-mcd-setup-*.sh
+*.tmp
+.ibm-mcd-key.*
+*apikey*.txt
